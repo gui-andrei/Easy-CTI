@@ -1,0 +1,5 @@
+[
+  {"source":"wazuh","src_ip":"8.8.8.8","message":"Consulta DNS para example.com"},
+  {"source":"crowdstrike","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","host":"LAB-01"},
+  {"source":"proxy","url":"https://example.com/login","user":"analista"}
+]

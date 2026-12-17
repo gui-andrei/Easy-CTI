@@ -1,0 +1,12 @@
+EASY CTI v2.4.2 para Windows
+1) Execute: .\install_windows.ps1 -ValidateOnly
+2) Execute: .\install_windows.ps1
+3) Inicie:  .\start_windows.cmd
+4) Abra:    http://127.0.0.1:8091/ (no primeiro acesso, o próprio dashboard pede para criar o usuário administrador e a senha)
+5) Estado:  .\status_windows.cmd
+Consulte docs\INSTALL_WINDOWS.md para migração e diagnóstico.
+
+LIMPAR PESQUISAS (v2.4.2)
+Para apagar só o que foi pesquisado (mantendo usuários, cofre, configurações e listas): Configurações > Limpar pesquisas no painel (administrador), ou
+  .\.venv\Scripts\python.exe -m cti cleanup --simular   (depois sem --simular; pede para digitar APAGAR)
+Antes de apagar, uma cópia do banco vai para data/backups/.

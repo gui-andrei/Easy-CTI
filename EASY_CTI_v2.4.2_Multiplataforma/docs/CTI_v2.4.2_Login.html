@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%2064%2064%22%20role=%22img%22%20aria-label=%22EASY%20CTI%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22fvg%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%2300d9ff%22%2F%3E%3Cstop%20offset=%22.58%22%20stop-color=%22%237b4dff%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%23ff2bd6%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id=%22fvs%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%230a1c38%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%2304101f%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20x=%222%22%20y=%222%22%20width=%2260%22%20height=%2260%22%20rx=%2216%22%20fill=%22url(%23fvg)%22%2F%3E%3Crect%20x=%222.75%22%20y=%222.75%22%20width=%2258.5%22%20height=%2258.5%22%20rx=%2215.3%22%20fill=%22none%22%20stroke=%22%23ffffff%22%20stroke-opacity=%22.28%22%20stroke-width=%221.5%22%2F%3E%3Cpath%20d=%22M32%209.5%2050%2016v14.5C50%2042%2042.4%2050.3%2032%2054.5%2021.6%2050.3%2014%2042%2014%2030.5V16Z%22%20fill=%22url(%23fvs)%22%20stroke=%22%23eafcff%22%20stroke-opacity=%22.92%22%20stroke-width=%222.2%22%20stroke-linejoin=%22round%22%2F%3E%3Cpath%20d=%22M21.5%2029.5a11%2011%200%200%201%2021%200%22%20fill=%22none%22%20stroke=%22%2300d9ff%22%20stroke-opacity=%22.55%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%2F%3E%3Cg%20stroke=%22%23cfe9ff%22%20stroke-width=%222.3%22%20stroke-linecap=%22round%22%3E%3Cpath%20d=%22M32%2025.5%2024.5%2038.5M32%2025.5l7.5%2013M24.5%2038.5h15%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx=%2232%22%20cy=%2225.5%22%20r=%224.1%22%20fill=%22%2339ff88%22%2F%3E%3Ccircle%20cx=%2224.5%22%20cy=%2238.5%22%20r=%223.7%22%20fill=%22%2300d9ff%22%2F%3E%3Ccircle%20cx=%2239.5%22%20cy=%2238.5%22%20r=%223.7%22%20fill=%22%23ff2bd6%22%2F%3E%3C%2Fsvg%3E"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EASY CTI v2.4.2 · Entrar</title>
+<meta name="robots" content="noindex">
+<style>
+html,body{margin:0;height:100%;background:#010309}
+.lg-root{position:fixed;inset:0;z-index:50;overflow:hidden;background:radial-gradient(1100px 700px at 50% 55%,#0a1a35 0%,#040a17 55%,#010309 100%);color:#e8f1ff;font:14px Inter,Segoe UI,Arial,sans-serif}
+.lg-root canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lg-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,#000a 100%)}
+.lg-top{position:absolute;left:28px;top:22px;display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.16em;font-size:12px;color:#9fd8ff;text-transform:uppercase}
+.lg-top i{width:8px;height:8px;border-radius:50%;background:#39ff88;box-shadow:0 0 10px #39ff88;display:inline-block;animation:lgPulse 2.4s ease-in-out infinite}
+.lg-card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(400px,calc(100vw - 32px));padding:30px 30px 24px;border-radius:20px;background:linear-gradient(160deg,#0d1d3acc,#060d1dd9);border:1px solid #2be6ff40;box-shadow:0 0 0 1px #ffffff08 inset,0 30px 80px #000c,0 0 60px #00d0ff1f;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%)}
+.lg-logo{display:flex;align-items:center;gap:13px;margin-bottom:18px}
+.lg-mark{width:52px;height:56px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(145deg,#00d9ff,#7b4dff 60%,#ff2bd6);box-shadow:0 0 26px #00d9ff55;font-weight:900;font-size:17px;letter-spacing:.04em;color:#04101f}
+.lg-logo h1{margin:0;font-size:22px;letter-spacing:.02em}.lg-logo p{margin:2px 0 0;color:#8fb3d9;font-size:12.5px}
+.lg-form{display:grid;gap:12px}
+.lg-field{display:grid;gap:6px}.lg-field[hidden],.lg-hint[hidden]{display:none}.lg-field span{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#8fb3d9}
+.lg-input{position:relative}
+.lg-input input{width:100%;box-sizing:border-box;padding:12px 13px;border-radius:11px;border:1px solid #27406a;background:#050c1acc;color:#eef6ff;font-size:14.5px;outline:0;transition:border-color .2s,box-shadow .2s}
+.lg-input input:focus{border-color:#00d9ff;box-shadow:0 0 0 3px #00d9ff26}
+.lg-eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:#8fb3d9;cursor:pointer;font-size:12px;padding:6px 8px;border-radius:8px}
+.lg-eye:hover{color:#fff;background:#ffffff10}
+.lg-btn{margin-top:4px;padding:12px 14px;border:0;border-radius:11px;cursor:pointer;font-weight:800;font-size:14.5px;letter-spacing:.02em;color:#03101f;background:linear-gradient(90deg,#00e1ff,#39ff88);box-shadow:0 8px 26px #00d9ff33;transition:filter .2s,transform .1s}
+.lg-btn:hover{filter:brightness(1.08)}.lg-btn:active{transform:translateY(1px)}.lg-btn:disabled{opacity:.55;cursor:not-allowed;filter:grayscale(.4)}
+.lg-msg{font-size:13px;border-radius:10px}.lg-msg:empty{display:none}
+.lg-msg.err{padding:9px 11px;background:#ff2b5c1c;border:1px solid #ff2b5c55;color:#ffc4d1}
+.lg-msg.lock{padding:9px 11px;background:#ffb02014;border:1px solid #ffb02066;color:#ffe2a3}
+.lg-msg.ok{padding:9px 11px;background:#39ff8814;border:1px solid #39ff8855;color:#c3ffd9}
+.lg-hint{font-size:12px;color:#8fb3d9;margin:-2px 0 0}
+.lg-notice{margin-top:16px;padding-top:13px;border-top:1px solid #ffffff14;display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:#8fb3d9}
+.lg-notice b{color:#cfe6ff;font-weight:700}
+.lg-ticker{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;gap:26px;padding:0 24px;background:linear-gradient(0deg,#000c,#0000);font:11.5px ui-monospace,SFMono-Regular,Consolas,monospace;color:#7fa8cf;white-space:nowrap;overflow:hidden}
+.lg-ticker b{color:#2be6ff;font-weight:700}.lg-ticker .m{color:#ff5ce1}.lg-ticker .g{color:#39ff88}
+.lg-tag{position:absolute;right:22px;bottom:42px;font-size:11px;color:#7fa8cf;background:#030915b3;border:1px solid #1b3357;padding:5px 9px;border-radius:8px}
+.lg-legend{position:absolute;left:24px;bottom:42px;display:flex;gap:12px;font-size:11px;color:#7fa8cf}
+.lg-legend i{display:inline-block;width:16px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+@keyframes lgPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media(max-width:700px){.lg-legend,.lg-tag{display:none}.lg-card{padding:24px 20px 20px}}
+@media(prefers-reduced-motion:reduce){.lg-top i{animation:none}}
+
+.lg-mark{width:56px;height:56px;background:none;box-shadow:0 0 28px #00d9ff40;border-radius:16px;font-size:0}.lg-mark svg{width:56px;height:56px;display:block}
+.lg-logo h1 .ez{font-weight:300}
+.lg-card{width:min(424px,calc(100vw - 32px));max-height:calc(100vh - 96px);overflow:auto;scrollbar-width:thin}
+.lg-steps{list-style:none;margin:-4px 0 16px;padding:0;display:flex;gap:8px}.lg-steps[hidden]{display:none}
+.lg-steps li{flex:1;display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:10px;border:1px solid #27406a;background:#050c1a99;color:#7fa8cf;font-size:12px;font-weight:700}
+.lg-steps li b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#16294a;color:#9fd8ff;font-size:11px;flex:none}
+.lg-steps li small{font-weight:600;color:#6f8fb3}
+.lg-steps li.on{border-color:#00d9ff;color:#e8f1ff;box-shadow:0 0 0 3px #00d9ff1a}.lg-steps li.on b{background:linear-gradient(145deg,#00d9ff,#39ff88);color:#03101f}
+.lg-steps li.done{color:#c3ffd9;border-color:#39ff8866}.lg-steps li.done b{background:#39ff88;color:#03101f}
+.lg-meter{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:5px;align-items:center;margin-top:-4px}.lg-meter[hidden]{display:none}
+.lg-meter i{height:5px;border-radius:3px;background:#1b2c49;transition:background .2s}
+.lg-meter span{font-size:11.5px;color:#8fb3d9;min-width:96px;text-align:right}
+.lg-meter[data-l="0"] i:nth-child(-n+1){background:#ff2b5c}.lg-meter[data-l="1"] i:nth-child(-n+1){background:#ffb020}
+.lg-meter[data-l="2"] i:nth-child(-n+2){background:#ffd84a}.lg-meter[data-l="3"] i:nth-child(-n+3){background:#7dff9e}
+.lg-meter[data-l="4"] i:nth-child(-n+4){background:#39ff88}.lg-meter[data-l=""] i{background:#1b2c49}
+.lg-rules{list-style:none;margin:-2px 0 0;padding:9px 11px;display:grid;gap:3px;border-radius:10px;background:#050c1a99;border:1px solid #1b3357;font-size:12px;color:#8fb3d9}.lg-rules[hidden]{display:none}
+.lg-rules li:before{content:"○";display:inline-block;width:16px;color:#4d6a8f}.lg-rules li.ok{color:#c3ffd9}.lg-rules li.ok:before{content:"✓";color:#39ff88}
+.lg-rules li.bad{color:#ffc4d1}.lg-rules li.bad:before{content:"✕";color:#ff5c7c}
+.lg-vtext{margin:0;font-size:12.8px;line-height:1.5;color:#b9d3f0}.lg-vtext b{color:#fff}
+.lg-btn2{padding:10px 14px;border-radius:11px;border:1px solid #2b4a78;background:transparent;color:#cfe6ff;font-weight:700;font-size:13.5px;cursor:pointer}
+.lg-btn2:hover{background:#ffffff0d;border-color:#4b74ad}.lg-row2{display:grid;gap:8px}
+form[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="lg-root" id="lgRoot" role="main">
+ <canvas id="lgCanvas" aria-hidden="true"></canvas><div class="lg-vignette"></div>
+ <div class="lg-top"><i></i>EASY CTI · Threat Intelligence</div>
+ <div class="lg-card" role="dialog" aria-labelledby="lgTitle">
+  <div class="lg-logo"><div class="lg-mark"><svg viewBox="0 0 64 64" role="img" aria-label="EASY CTI"><defs><linearGradient id="lgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d9ff"/><stop offset=".58" stop-color="#7b4dff"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient><linearGradient id="lgs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1c38"/><stop offset="1" stop-color="#04101f"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lgg)"/><rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.3" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.5"/><path d="M32 9.5 50 16v14.5C50 42 42.4 50.3 32 54.5 21.6 50.3 14 42 14 30.5V16Z" fill="url(#lgs)" stroke="#eafcff" stroke-opacity=".92" stroke-width="2.2" stroke-linejoin="round"/><path d="M21.5 29.5a11 11 0 0 1 21 0" fill="none" stroke="#00d9ff" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round"/><g stroke="#cfe9ff" stroke-width="2.3" stroke-linecap="round"><path d="M32 25.5 24.5 38.5M32 25.5l7.5 13M24.5 38.5h15"/></g><circle cx="32" cy="25.5" r="4.1" fill="#39ff88"/><circle cx="24.5" cy="38.5" r="3.7" fill="#00d9ff"/><circle cx="39.5" cy="38.5" r="3.7" fill="#ff2bd6"/></svg></div><div><h1 id="lgTitle">Entrar no EASY CTI</h1><p id="lgSub">Plataforma de inteligência de ameaças</p></div></div>
+  <ol class="lg-steps" id="lgSteps" hidden aria-label="Etapas do primeiro acesso"><li id="lgStep1" class="on"><b>1</b>Administrador</li><li id="lgStep2"><b>2</b>Cofre <small>(opcional)</small></li></ol>
+  <form class="lg-form" id="lgForm" autocomplete="on" novalidate>
+   <label class="lg-field"><span>Usuário</span><div class="lg-input"><input id="lgUser" name="username" autocomplete="username" required maxlength="64" spellcheck="false" autocapitalize="off"></div></label>
+   <label class="lg-field"><span>Senha</span><div class="lg-input"><input id="lgPass" name="password" type="password" autocomplete="current-password" required maxlength="256"><button type="button" class="lg-eye" id="lgEye" aria-label="Mostrar senha">mostrar</button></div></label>
+   <div class="lg-meter" id="lgMeter" data-l="" hidden aria-live="polite"><i></i><i></i><i></i><i></i><span id="lgMeterTxt">força da senha</span></div>
+   <label class="lg-field" id="lgConfirmRow" hidden><span>Confirmar senha</span><div class="lg-input"><input id="lgConfirm" type="password" autocomplete="new-password" maxlength="256"></div></label>
+   <ul class="lg-rules" id="lgPolicy" hidden aria-label="Política de senha"><li data-r="len">Ao menos 12 caracteres (prefira uma frase-senha)</li><li data-r="user">Diferente do nome de usuário</li><li data-r="rep">Sem repetição excessiva (4+ caracteres distintos)</li><li data-r="conf">Confirmação igual à senha</li></ul>
+   <div class="lg-msg" id="lgMsg" role="alert" aria-live="polite"></div>
+   <button class="lg-btn" id="lgBtn" type="submit">Entrar</button>
+  </form>
+  <form class="lg-form" id="lgVaultForm" autocomplete="off" novalidate hidden>
+   <p class="lg-vtext">O cofre guarda as chaves de API das integrações cifradas no banco. Ele usa uma <b>senha própria, diferente da senha de login</b>, e essa senha <b>não pode ser recuperada</b> — guarde-a em um gerenciador de senhas.</p>
+   <label class="lg-field"><span>Senha do cofre</span><div class="lg-input"><input id="lgVault" type="password" autocomplete="new-password" maxlength="256"><button type="button" class="lg-eye" id="lgVEye" aria-label="Mostrar senha do cofre">mostrar</button></div></label>
+   <div class="lg-meter" id="lgVMeter" data-l=""><i></i><i></i><i></i><i></i><span id="lgVMeterTxt">força da senha</span></div>
+   <label class="lg-field"><span>Confirmar senha do cofre</span><div class="lg-input"><input id="lgVaultConfirm" type="password" autocomplete="new-password" maxlength="256"></div></label>
+   <ul class="lg-rules" id="lgVPolicy" aria-label="Regras da senha do cofre"><li data-r="len">Ao menos 12 caracteres</li><li data-r="diff">Diferente da senha de login</li><li data-r="conf">Confirmação igual à senha</li></ul>
+   <div class="lg-msg" id="lgVMsg" role="alert" aria-live="polite"></div>
+   <div class="lg-row2"><button class="lg-btn" id="lgVBtn" type="submit">Inicializar cofre e continuar</button><button class="lg-btn2" id="lgSkip" type="button">Pular por agora</button></div>
+   <p class="lg-hint">Dá para fazer depois em 🔑 Configurações → Cofre de credenciais.</p>
+  </form>
+  <div class="lg-notice"><span><b>Acesso restrito — uso autorizado.</b><br>Acessos e tentativas são registrados.</span><span id="lgVersion">v2.4.2</span></div>
+ </div>
+ <div class="lg-legend" aria-hidden="true"><span><i style="background:#2be6ff"></i><i style="background:#ff5ce1"></i><i style="background:#39ff88"></i>trajetórias decorativas (cores sem significado)</span></div>
+ <div class="lg-tag">animação ilustrativa — não representa ataques reais</div>
+ <div class="lg-ticker" id="lgTicker" aria-hidden="true"></div>
+</div>
+<noscript><p style="position:fixed;top:10px;left:10px;color:#fff">Ative o JavaScript para entrar no CTI.</p></noscript>
+<script>
+(function(){
+const LAND=[
+[[-168,66],[-156,71.5],[-128,70],[-95,72],[-82,73],[-78,67],[-62,60],[-56,52],[-66,45],[-70,42],[-76,38],[-81,31],[-80,26],[-82,25],[-85,30],[-90,29],[-97,27],[-97,22],[-90,21],[-87,21],[-88,16],[-83,15],[-83,10],[-79,9],[-80,7],[-85,10],[-92,14],[-105,20],[-110,24],[-112,30],[-117,33],[-121,35],[-124,40],[-125,49],[-130,54],[-135,58],[-142,60],[-150,60],[-155,58],[-165,54],[-160,58],[-166,61]],
+[[-73,78],[-60,82],[-35,83],[-20,81],[-18,76],[-22,70],[-32,68],[-42,60],[-48,61],[-53,66],[-56,72],[-66,76]],
+[[-24,64],[-22,66.4],[-15,66.5],[-13.5,65],[-18,63.4]],
+[[-85,22],[-80,23.2],[-74.2,20.2],[-77.5,19.8]],
+[[-80,9],[-72,12],[-62,10],[-52,5],[-50,0],[-44,-2],[-35,-6],[-35,-9],[-39,-14],[-39,-19],[-41,-22],[-48,-26],[-53,-33],[-57,-36],[-62,-41],[-65,-45],[-69,-52],[-68,-55],[-72,-54],[-75,-50],[-74,-44],[-73,-37],[-71,-30],[-70,-18],[-76,-14],[-81,-5],[-80,0],[-77,7]],
+[[-9,37],[-9,43],[-2,43.5],[-4.5,48.5],[2,51],[8,54],[8.5,57],[5,62],[12,65],[15,69],[22,70.5],[28,71],[40,67],[44,68.5],[54,68.5],[68,72],[80,73],[87,75],[100,77],[112,74],[130,71.5],[150,71],[170,69.5],[180,68.5],[180,65],[172,64],[163,60],[163,56.5],[157,51],[155,57],[150,59.5],[143,59],[137,54],[141,52],[140,48],[135,43.5],[129,40],[126,37.5],[126,35],[122,37],[121,40],[118,39],[121,36],[122,31],[118,24],[109,21.5],[106,20],[109,11.5],[105,9],[100,13.5],[100,8],[104,1.5],[98,8],[97,16.5],[92,21.5],[87,21.5],[80,15.5],[77,8],[73,16],[70,22.5],[62,25],[57,25.5],[52,27.5],[48,30],[50,26],[56,26],[59,22.5],[52,16],[44,12.7],[39,21.5],[35,28],[32.5,30],[34,31],[36,36.5],[30,36.3],[26,39.5],[29,41],[28,42],[30,45],[36,45],[39.5,47],[37,44.5],[41,41],[29.5,41.2],[26,40.8],[23,38],[21,38],[19.5,42],[13,45.5],[16,41.5],[18.5,40],[16,38],[12,42],[7.5,43.8],[3,43.3],[0.5,40.5],[-2,36.7],[-5.5,36]],
+[[-5.5,50],[1.5,51],[1.7,52.7],[-0.5,54.5],[-1.8,57.5],[-3.5,58.6],[-5,58.6],[-6.2,56.5],[-3,54],[-4.7,53],[-5.3,51.7]],
+[[-10,51.6],[-6,52],[-6,54.5],[-8,55.2],[-10,54]],
+[[-17,21],[-13,27.5],[-9.5,32],[-6,35.8],[3,36.8],[10,37.2],[10.5,33.5],[15,32.5],[20,30.5],[25,31.7],[32.3,31.3],[34.5,27.5],[37,22],[38.5,18],[43.3,12.5],[51,11.8],[48,4.5],[43,-1],[39,-6.5],[40.5,-15],[35,-20.5],[32.8,-26],[28,-33],[22,-34.5],[18.5,-34],[15,-27],[12,-18],[13.5,-12],[12,-6],[9,-1],[9.5,3],[5.5,4.3],[2,6.3],[-7.5,4.4],[-13,8.5],[-17,14.5]],
+[[44,-25],[47,-25],[50,-15.5],[49.5,-12],[44,-17],[43.5,-22]],
+[[114,-22],[115,-34],[123,-34],[129,-31.5],[134,-32.5],[140,-38],[146,-39],[150,-37.5],[153,-31],[153,-25],[146,-19],[142.5,-10.7],[141,-17],[136,-12],[132,-11.3],[126,-14],[121,-19.5]],
+[[172.5,-34.5],[178,-37.5],[175,-41.5],[171,-44],[167,-46.5],[172,-41]],
+[[130,31],[135,34],[140,35.5],[142,41.5],[141.5,45.5],[145.5,44],[141,40],[139,35],[131,33.5]],
+[[95,5.5],[104,-2],[106,-6],[101,-2],[97,1.8]],[[109,1.5],[110,-2],[116.5,-3],[118,1],[116,7],[113,3.5]],
+[[131,-1],[141,-2.5],[147,-6],[150,-10.5],[143,-9],[135,-4.5]],[[105.5,-6],[114.5,-7.5],[114,-8.6],[106,-7.3]],
+[[120,18.5],[124,13],[126,9],[125.5,6],[122,7],[121.5,13]],
+[[-180,-71],[-120,-73],[-60,-64],[-30,-77],[20,-70],[70,-68],[120,-66],[170,-72],[180,-71],[180,-90],[-180,-90]]
+];
+const PREVIEW=false;
+const $l=id=>document.getElementById(id);
+const cv=$l('lgCanvas'),ctx=cv.getContext('2d',{alpha:false});
+const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const D2R=Math.PI/180;let W=0,H=0,R=0,CX=0,CY=0,DPR=1;
+function inside(lon,lat,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const [xi,yi]=poly[i],[xj,yj]=poly[j];if(((yi>lat)!==(yj>lat))&&(lon<(xj-xi)*(lat-yi)/(yj-yi)+xi))c=!c}return c}
+const DOTS=[];
+for(let lat=-84;lat<=84;lat+=2.1){const step=2.1/Math.max(.25,Math.cos(lat*D2R));for(let lon=-180;lon<180;lon+=step){if(LAND.some(p=>inside(lon,lat,p))){const la=lat*D2R,lo=lon*D2R;DOTS.push([Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)])}}}
+const GRAT=[];for(let lat=-60;lat<=60;lat+=30)for(let lon=-180;lon<180;lon+=3){const la=lat*D2R,lo=lon*D2R;GRAT.push([Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)])}
+for(let lon=-180;lon<180;lon+=30)for(let lat=-84;lat<=84;lat+=3){const la=lat*D2R,lo=lon*D2R;GRAT.push([Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)])}
+const STARS=Array.from({length:160},()=>[Math.random(),Math.random(),Math.random()*1.2+.2,Math.random()]);
+const COLORS=['#2be6ff','#ff5ce1','#39ff88','#2be6ff','#b48cff'];
+let rot=48*D2R;const tilt=16*D2R;const ct=Math.cos(tilt),st=Math.sin(tilt);
+function proj(v){const cr=Math.cos(rot),sr=Math.sin(rot);const x=v[0]*cr+v[2]*sr,z0=-v[0]*sr+v[2]*cr,y=v[1]*ct-z0*st,z=v[1]*st+z0*ct;return [CX+x*R,CY-y*R,z]}
+function slerp(a,b,t){const d=Math.acos(Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])))||1e-6;const s1=Math.sin((1-t)*d)/Math.sin(d),s2=Math.sin(t*d)/Math.sin(d);return [a[0]*s1+b[0]*s2,a[1]*s1+b[1]*s2,a[2]*s1+b[2]*s2,d]}
+const arcs=[],rings=[];let drawn=0;
+function newArc(){const a=DOTS[(Math.random()*DOTS.length)|0],b=DOTS[(Math.random()*DOTS.length)|0];const d=Math.acos(Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])));if(d<.25||d>2.2)return;arcs.push({a,b,d,t:0,sp:.004+Math.random()*.006,c:COLORS[(Math.random()*COLORS.length)|0]});drawn++}
+function arcPoint(o,t){const p=slerp(o.a,o.b,t);const h=1+Math.sin(Math.PI*t)*Math.min(.38,o.d*.22);return [p[0]*h,p[1]*h,p[2]*h]}
+function size(){DPR=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);ctx.setTransform(DPR,0,0,DPR,0,0);R=Math.min(W*.34,H*.47);CX=W*.5;CY=H*.52;paintBg()}
+let bg=null;
+function paintBg(){bg=document.createElement('canvas');bg.width=cv.width;bg.height=cv.height;const b=bg.getContext('2d');b.setTransform(DPR,0,0,DPR,0,0);const g=b.createRadialGradient(CX,CY,R*.2,CX,CY,Math.max(W,H)*.75);g.addColorStop(0,'#071631');g.addColorStop(.45,'#040b1a');g.addColorStop(1,'#010309');b.fillStyle=g;b.fillRect(0,0,W,H);
+ for(const s of STARS){b.fillStyle='rgba(160,200,255,'+(.15+.35*s[3])+')';b.fillRect(s[0]*W,s[1]*H,s[2],s[2])}
+ const halo=b.createRadialGradient(CX,CY,R*.92,CX,CY,R*1.22);halo.addColorStop(0,'rgba(0,200,255,.20)');halo.addColorStop(1,'rgba(0,200,255,0)');b.fillStyle=halo;b.beginPath();b.arc(CX,CY,R*1.22,0,7);b.fill();
+ const body=b.createRadialGradient(CX-R*.35,CY-R*.4,R*.1,CX,CY,R);body.addColorStop(0,'#0c2447');body.addColorStop(1,'#050e20');b.fillStyle=body;b.beginPath();b.arc(CX,CY,R,0,7);b.fill();
+ b.strokeStyle='rgba(43,230,255,.35)';b.lineWidth=1.2;b.beginPath();b.arc(CX,CY,R,0,7);b.stroke()}
+const BUCKETS=6;const bucketPaths=new Array(BUCKETS);
+function frame(){ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(bg,0,0);ctx.setTransform(DPR,0,0,DPR,0,0);
+ ctx.fillStyle='rgba(70,140,220,.22)';ctx.beginPath();for(const v of GRAT){const p=proj(v);if(p[2]>0)ctx.rect(p[0],p[1],1,1)}ctx.fill();
+ for(let i=0;i<BUCKETS;i++)bucketPaths[i]=new Path2D();
+ for(const v of DOTS){const p=proj(v);if(p[2]<=0)continue;const bi=Math.min(BUCKETS-1,(p[2]*BUCKETS)|0);const s=1.2+1.3*p[2];bucketPaths[bi].rect(p[0]-s/2,p[1]-s/2,s,s)}
+ for(let i=0;i<BUCKETS;i++){const z=(i+.5)/BUCKETS;ctx.fillStyle='rgba(60,225,255,'+((.3+.7*z)*.92).toFixed(3)+')';ctx.fill(bucketPaths[i])}
+ for(let i=arcs.length-1;i>=0;i--){const o=arcs[i];const head=Math.min(1,o.t),tail=Math.max(0,o.t-.45);const N=22;const pts=[];for(let k=0;k<=N;k++){const p=proj(arcPoint(o,tail+(head-tail)*k/N));pts.push(p[2]<-.12?null:p)}
+  const path=new Path2D();let open=false;for(const p of pts){if(!p){open=false;continue}if(!open){path.moveTo(p[0],p[1]);open=true}else path.lineTo(p[0],p[1])}
+  const fade=o.t>1?Math.max(0,1-(o.t-1)/.45):1;ctx.strokeStyle=o.c;ctx.globalAlpha=.18*fade;ctx.lineWidth=5;ctx.stroke(path);ctx.globalAlpha=.9*fade;ctx.lineWidth=1.6;ctx.stroke(path);
+  const last=pts[pts.length-1];if(o.t<1&&last){ctx.globalAlpha=1;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(last[0],last[1],2.2,0,7);ctx.fill()}
+  if(!reduce)o.t+=o.sp;if(o.t>=1&&!o.hit){o.hit=1;rings.push({v:o.b,r:0,c:o.c})}if(o.t>1.45)arcs.splice(i,1)}
+ for(let i=rings.length-1;i>=0;i--){const r=rings[i];const p=proj(r.v);if(p[2]>0){ctx.globalAlpha=Math.max(0,1-r.r/18);ctx.strokeStyle=r.c;ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(p[0],p[1],r.r,r.r*Math.max(.25,p[2]),0,0,7);ctx.stroke()}r.r+=reduce?0:.45;if(r.r>18)rings.splice(i,1)}
+ ctx.globalAlpha=1}
+const stats={frames:0,start:performance.now(),dots:DOTS.length};window.__lgStats=stats;
+let last=0,timer=0,raf=0;
+function loop(ts){raf=requestAnimationFrame(loop);if(document.hidden)return;const dt=Math.min(64,ts-(last||ts));last=ts;rot-=dt*0.00008;if(arcs.length<16&&Math.random()<.08)newArc();frame();stats.frames++}
+function ticker(){const el=$l('lgTicker');if(!el)return;const t=new Date();el.innerHTML='<span>ANIMAÇÃO ILUSTRATIVA · não são dados reais</span><span>arcos desenhados nesta sessão <b>'+drawn.toLocaleString('pt-BR')+'</b></span><span>pontos de terra <b>'+DOTS.length.toLocaleString('pt-BR')+'</b></span><span>projeção <span class="g">ortográfica</span> · rotação <span class="m">'+((rot/D2R)%360).toFixed(0)+'°</span></span><span>hora local <b>'+t.toLocaleTimeString('pt-BR')+'</b></span>'}
+window.addEventListener('resize',()=>{size();if(reduce)frame()});
+size();
+if(reduce){for(let i=0;i<12;i++)newArc();arcs.forEach(o=>o.t=.6+Math.random()*.4);frame();stats.static=true}else{for(let i=0;i<6;i++)newArc();raf=requestAnimationFrame(loop)}
+ticker();timer=setInterval(ticker,1000);
+window.__lgStop=()=>{cancelAnimationFrame(raf);clearInterval(timer)};
+// ------------------------------------------------------------------ formulário e assistente de primeiro acesso (v2.4.1)
+const MIN=12,USER_RE=/^[A-Za-z0-9._@-]{3,64}$/;
+let mode='login',lockTimer=0,csrf=null,loginPw='';
+const EMBED=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+const ss={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+const msgIn=(id,t,kind)=>{const m=$l(id);m.className='lg-msg'+(t?' '+(kind||'err'):'');m.textContent=t||''};
+const msg=(t,kind)=>msgIn('lgMsg',t,kind),vmsg=(t,kind)=>msgIn('lgVMsg',t,kind);
+function eye(btn,ids){$l(btn).onclick=()=>{const f=ids.map($l);const show=f[0].type==='password';f.forEach(x=>x.type=show?'text':'password');$l(btn).textContent=show?'ocultar':'mostrar';$l(btn).setAttribute('aria-label',show?'Ocultar senha':'Mostrar senha')}}
+eye('lgEye',['lgPass','lgConfirm']);eye('lgVEye',['lgVault','lgVaultConfirm']);
+function policy(p,u){return{len:p.length>=MIN&&p.length<=256,user:!!p&&(!u||p.trim().toLowerCase()!==u.trim().toLowerCase()),rep:new Set(p).size>=4}}
+function level(p,u){if(!p)return '';const r=policy(p,u);if(!r.len||!r.user||!r.rep)return 0;const cls=[/[a-z]/,/[A-Z]/,/\d/,/[^A-Za-z0-9]/].filter(x=>x.test(p)).length;return Math.min(4,1+(p.length>=16)+(p.length>=20)+(cls>=3))}
+const LV=['não atende à política','aceitável','boa','forte','muito forte'];
+function meter(id,p,u){const l=level(p,u);$l(id).dataset.l=String(l);$l(id+'Txt').textContent=l===''?'força da senha':'força: '+LV[l]}
+function rules(listId,state){$l(listId).querySelectorAll('li').forEach(li=>{const v=state[li.dataset.r];li.className=v===null?'':v?'ok':'bad'})}
+function refresh(){if(mode!=='setup')return;const u=$l('lgUser').value,p=$l('lgPass').value,c=$l('lgConfirm').value;const r=policy(p,u);meter('lgMeter',p,u);
+ rules('lgPolicy',{len:p?r.len:null,user:p?r.user:null,rep:p?r.rep:null,conf:c?(c===p):null})}
+function vrefresh(){const p=$l('lgVault').value,c=$l('lgVaultConfirm').value;meter('lgVMeter',p,'');rules('lgVPolicy',{len:p?p.length>=MIN:null,diff:p?(!loginPw||p!==loginPw):null,conf:c?(c===p):null})}
+['lgUser','lgPass','lgConfirm'].forEach(id=>$l(id).addEventListener('input',refresh));['lgVault','lgVaultConfirm'].forEach(id=>$l(id).addEventListener('input',vrefresh));
+function setMode(m){mode=m;const setup=m==='setup',vault=m==='vault';
+ $l('lgForm').hidden=vault;$l('lgVaultForm').hidden=!vault;$l('lgSteps').hidden=!(setup||vault);
+ $l('lgStep1').className=setup?'on':vault?'done':'';$l('lgStep2').className=vault?'on':'';
+ $l('lgConfirmRow').hidden=!setup;$l('lgPolicy').hidden=!setup;$l('lgMeter').hidden=!setup;
+ $l('lgTitle').textContent=setup?'Primeiro acesso — crie o administrador':vault?'Proteja suas chaves — inicialize o cofre':'Entrar no EASY CTI';
+ $l('lgSub').textContent=setup?'Bem-vindo ao EASY CTI — nenhum usuário cadastrado: esta conta terá papel de administrador.':vault?'Etapa opcional · senha separada da senha de login':'Plataforma de inteligência de ameaças';
+ $l('lgBtn').textContent=setup?'Criar administrador e entrar':'Entrar';$l('lgPass').setAttribute('autocomplete',setup?'new-password':'current-password');
+ document.title='EASY CTI v2.4.2 · '+(setup?'Primeiro acesso':vault?'Cofre de credenciais':'Entrar');
+ if(setup&&!$l('lgUser').value)$l('lgUser').value='admin';
+ if(setup)refresh();if(vault){vrefresh();setTimeout(()=>$l('lgVault').focus(),30)}}
+function lockout(sec,text,btnId,out){clearInterval(lockTimer);const btn=$l(btnId||'lgBtn');btn.disabled=true;let left=Math.max(1,sec|0);const tick=()=>{const m=Math.floor(left/60),s=left%60;(out||msg)(text+' Tente novamente em '+m+':'+String(s).padStart(2,'0')+'.','lock');if(--left<0){clearInterval(lockTimer);btn.disabled=false;(out||msg)('')}};tick();lockTimer=setInterval(tick,1000)}
+async function call(method,path,body){const h={Accept:'application/json'};if(body)h['Content-Type']='application/json';if(csrf&&method!=='GET')h['X-CSRF-Token']=csrf;
+ const r=await fetch(path,{method,headers:h,credentials:'same-origin',body:body?JSON.stringify(body):undefined});let d=null;try{d=await r.json()}catch(e){}return [r,d||{}]}
+function finish(flag){loginPw='';if(flag)ss.set('ctiFirstRun',flag);
+ if(PREVIEW){window.__lgEnter&&window.__lgEnter($l('lgUser').value.trim(),flag);return}
+ msg('Abrindo o painel…','ok');location.replace('/dashboard')}
+function validSetup(user,pass){if(!USER_RE.test(user))return 'Usuário inválido: use 3 a 64 caracteres (letras, números, ponto, hífen, sublinhado ou @).';
+ const r=policy(pass,user);if(!r.len)return 'A senha precisa ter ao menos 12 caracteres.';if(!r.user)return 'A senha não pode ser igual ao usuário.';if(!r.rep)return 'A senha é repetitiva demais; use uma frase-senha.';
+ if(pass!==$l('lgConfirm').value)return 'A confirmação não confere com a senha.';return ''}
+$l('lgForm').addEventListener('submit',async ev=>{ev.preventDefault();const user=$l('lgUser').value.trim(),pass=$l('lgPass').value;if(!user||!pass){msg('Informe usuário e senha.');return}
+ if(mode==='setup'){const bad=validSetup(user,pass);if(bad){msg(bad);refresh();return}}
+ if(PREVIEW){loginPw=pass;$l('lgPass').value='';$l('lgConfirm').value='';msg('Prévia: administrador ilustrativo criado (sem backend).','ok');
+  setTimeout(()=>{msg('');if(EMBED)finish('');else setMode('vault')},350);return}
+ const btn=$l('lgBtn');btn.disabled=true;const label=btn.textContent;btn.textContent=mode==='setup'?'Criando administrador…':'Verificando…';
+ try{const setup=mode==='setup';const [r,d]=await call('POST',setup?'/api/auth/bootstrap':'/api/auth/login',{username:user,password:pass});
+  if(r.ok&&setup){csrf=d.csrf_token||null;loginPw=pass;$l('lgPass').value='';$l('lgConfirm').value='';btn.textContent=label;btn.disabled=false;msg('');
+   let init=false;try{const [vr,vd]=await call('GET','/api/admin/vault/status');init=vr.ok&&!!vd.initialized}catch(e){}
+   if(init)finish('vault_existing');else setMode('vault');return}
+  if(r.ok){msg('Acesso liberado. Abrindo o painel…','ok');location.replace('/dashboard');return}
+  if(r.status===429){btn.textContent=label;lockout(Number(d.retry_after||r.headers.get('Retry-After')||900),setup?'Muitas tentativas de criar o administrador neste computador.':'Muitas tentativas sem sucesso. Acesso temporariamente bloqueado para este usuário neste computador.');return}
+  if(r.status===409&&setup){setMode('login');msg('O administrador já foi criado. Entre com usuário e senha.')}
+  else if(r.status===422){msg(typeof d.detail==='string'?d.detail:'Dados inválidos. Revise usuário e senha.')}
+  else msg(d.detail&&typeof d.detail==='string'?d.detail:'Usuário ou senha inválidos');
+  $l('lgPass').value='';$l('lgConfirm').value='';refresh();$l('lgPass').focus()}
+ catch(e){msg('Não foi possível conectar à API do CTI. Verifique se o serviço está em execução.')}
+ btn.textContent=label;if(!$l('lgMsg').classList.contains('lock'))btn.disabled=false});
+$l('lgVaultForm').addEventListener('submit',async ev=>{ev.preventDefault();const p=$l('lgVault').value,c=$l('lgVaultConfirm').value;
+ if(p.length<MIN){vmsg('A senha do cofre precisa ter ao menos 12 caracteres.');vrefresh();return}
+ if(loginPw&&p===loginPw){vmsg('Use uma senha diferente da senha de login.');vrefresh();return}
+ if(p!==c){vmsg('A confirmação não confere com a senha do cofre.');vrefresh();return}
+ if(PREVIEW){$l('lgVault').value='';$l('lgVaultConfirm').value='';vmsg('Prévia: cofre ilustrativo inicializado (sem backend).','ok');setTimeout(()=>finish('vault_done'),350);return}
+ const btn=$l('lgVBtn');btn.disabled=true;const label=btn.textContent;btn.textContent='Inicializando o cofre…';
+ try{const [r,d]=await call('POST','/api/admin/vault/initialize',{password:p});$l('lgVault').value='';$l('lgVaultConfirm').value='';vrefresh();
+  if(r.ok){if(d.admin_token)ss.set('ctiAdminToken',d.admin_token);vmsg('Cofre inicializado.','ok');finish('vault_done');return}
+  if(r.status===429){btn.textContent=label;lockout(300,'Muitas tentativas.','lgVBtn',vmsg);return}
+  if(r.status===401){finish('vault_skipped');return}
+  vmsg(typeof d.detail==='string'?d.detail:'Não foi possível inicializar o cofre.')}
+ catch(e){vmsg('Não foi possível conectar à API do CTI.')}
+ btn.textContent=label;btn.disabled=false});
+$l('lgSkip').onclick=()=>{$l('lgVault').value='';$l('lgVaultConfirm').value='';finish('vault_skipped')};
+setMode(PREVIEW||document.body.dataset.setup==='1'?'setup':'login');
+if(!PREVIEW){fetch('/api/auth/bootstrap-status',{headers:{Accept:'application/json'},credentials:'same-origin'}).then(r=>r.json()).then(d=>{if(d.version)$l('lgVersion').textContent='v'+d.version;if(mode!=='vault')setMode(d.needs_bootstrap?'setup':'login')}).catch(()=>msg('API do CTI indisponível no momento.'))}
+setTimeout(()=>{const u=$l('lgUser');if(mode==='setup'&&u.value){$l('lgPass').focus()}else u.focus()},50);
+})();
+</script>
+</body></html>

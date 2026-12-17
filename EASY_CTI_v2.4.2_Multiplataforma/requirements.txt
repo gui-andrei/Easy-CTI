@@ -1,0 +1,9 @@
+fastapi==0.136.3
+uvicorn==0.54.0
+streamlit==1.66.1
+requests==2.33.1
+pydantic==2.13.4
+python-dotenv==1.2.4
+python-multipart==0.0.34
+cryptography==50.0.0
+dnspython==2.9.2

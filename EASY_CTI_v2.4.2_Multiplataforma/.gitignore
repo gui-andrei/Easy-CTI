@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+data/*.db
+data/*.sqlite*
+logs/*
+run/*
+backups/
+!.gitkeep
+
+# v2.4.0 — laboratório Elasticsearch (senhas e certificados gerados localmente)
+deploy/elasticsearch/.env
+deploy/elasticsearch/certs/

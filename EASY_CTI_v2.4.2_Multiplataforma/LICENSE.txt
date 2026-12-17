@@ -1,0 +1,1 @@
+Uso interno e controlado. Revise licenças e termos de uso das APIs externas antes da implantação.

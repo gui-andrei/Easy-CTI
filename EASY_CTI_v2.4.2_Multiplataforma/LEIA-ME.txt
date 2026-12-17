@@ -1,0 +1,50 @@
+EASY CTI v2.4.2 — pacote único para Windows e Linux/Ubuntu
+
+Este diretório contém o mesmo código, dashboard e testes para os dois sistemas.
+Escolha somente os comandos do seu sistema operacional.
+
+WINDOWS 10/11/SERVER (PowerShell na pasta extraída)
+1) Pré-validar: .\install_windows.ps1 -ValidateOnly
+2) Instalar:    .\install_windows.ps1
+3) Iniciar:     .\start_windows.cmd
+4) Abrir:       http://127.0.0.1:8091/ (no primeiro acesso, o próprio dashboard pede para criar o usuário administrador e a senha)
+5) Estado:      .\status_windows.cmd
+6) Parar:       .\stop_windows.cmd
+
+LINUX/UBUNTU 22.04/24.04 (terminal na pasta extraída)
+1) Permissões:  chmod +x install_ubuntu.sh *_ubuntu.sh scripts/*_ubuntu.sh
+2) Pré-validar: ./install_ubuntu.sh --validate-only
+3) Instalar:    ./install_ubuntu.sh
+4) Iniciar:     ./start_ubuntu.sh
+5) Abrir:       http://127.0.0.1:8091/ (no primeiro acesso, o próprio dashboard pede para criar o usuário administrador e a senha)
+6) Estado:      ./status_ubuntu.sh
+7) Parar:       ./stop_ubuntu.sh
+
+CONFIGURAÇÃO PADRÃO
+- API e dashboard HTML: http://127.0.0.1:8091
+- Streamlit complementar: http://127.0.0.1:8506
+- Acesso remoto: desativado
+- Consultas externas: habilitadas
+- Login obrigatório (usuário e senha; papéis admin e analista)
+- SpiderFoot (externo) e perfil ativo: ligados por padrão, com travas por
+  varredura (escopo autorizado, admin, confirmação, auditoria); se não
+  estiverem instalados, o painel avisa e o CTI funciona normalmente.
+  Desligar: CTI_SPIDERFOOT_ALLOW_ACTIVE=false no .env. Veja docs/SPIDERFOOT.md
+- Ferramentas ProjectDiscovery + nuclei (opcionais): --install-projectdiscovery
+  (Linux) ou -InstallProjectDiscovery (Windows); só tlsx/uncover/asnmap/vulnx/notify:
+  --install-pd-extras ou -InstallProjectDiscoveryExtras; veja docs/PROJECTDISCOVERY.md
+
+O instalador cria o arquivo .env localmente. Nenhuma chave, token, senha,
+banco de dados ou cofre é incluído neste pacote.
+
+Documentação detalhada:
+- Passo a passo completo (Windows e Linux): INSTALACAO_PASSO_A_PASSO.md
+- Windows: docs\INSTALL_WINDOWS.md
+- Linux:   docs/INSTALL_UBUNTU.md
+- Geral:   README.md
+
+LIMPAR PESQUISAS (v2.4.2)
+Para apagar só o que foi pesquisado (mantendo usuários, cofre, configurações e listas): Configurações > Limpar pesquisas no painel (administrador), ou
+  .\.venv\Scripts\python.exe -m cti cleanup --simular   (depois sem --simular; pede para digitar APAGAR)
+  .venv/bin/python -m cti cleanup --simular   (depois sem --simular; pede para digitar APAGAR)
+Antes de apagar, uma cópia do banco vai para data/backups/.

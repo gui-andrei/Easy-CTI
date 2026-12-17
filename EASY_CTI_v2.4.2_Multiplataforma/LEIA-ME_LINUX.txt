@@ -1,0 +1,13 @@
+EASY CTI v2.4.2 para Linux/Ubuntu
+1) Execute: chmod +x install_ubuntu.sh *_ubuntu.sh scripts/*_ubuntu.sh
+2) Valide:  ./install_ubuntu.sh --validate-only
+3) Instale:  ./install_ubuntu.sh
+4) Inicie:   ./start_ubuntu.sh
+5) Abra:     http://127.0.0.1:8091/ (no primeiro acesso, o próprio dashboard pede para criar o usuário administrador e a senha)
+6) Estado:   ./status_ubuntu.sh
+Consulte docs/INSTALL_UBUNTU.md para migração e diagnóstico.
+
+LIMPAR PESQUISAS (v2.4.2)
+Para apagar só o que foi pesquisado (mantendo usuários, cofre, configurações e listas): Configurações > Limpar pesquisas no painel (administrador), ou
+  .venv/bin/python -m cti cleanup --simular   (depois sem --simular; pede para digitar APAGAR)
+Antes de apagar, uma cópia do banco vai para data/backups/.
